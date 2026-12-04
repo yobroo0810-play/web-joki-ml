@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kontak & Order — MLBB Joki Pro</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="top-loader" id="topLoader"></div>
+  <div class="grid-lines"></div>
+
+  <header id="header">
+    <div class="container">
+      <nav class="nav">
+        <a href="index.html" class="logo"><div class="logo-mark">ML</div><span>MLBB JOKI<small>PRO SERVICE</small></span></a>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="paket.html">Paket</a></li>
+          <li><a href="benefit.html">Benefit</a></li>
+          <li><a href="testimoni.html">Testimoni</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="kontak.html">Kontak</a></li>
+          <li><a href="kontak.html" class="nav-cta">Order Sekarang</a></li>
+        </ul>
+        <button class="burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="container">
+      <div class="breadcrumb"><a href="index.html">Home</a><span>/</span><span>Kontak</span></div>
+      <h1>Order &amp; <span class="grad">Konsultasi</span></h1>
+      <p>Isi form di bawah, lalu kirim langsung ke email atau WhatsApp kami. Dibalas dalam hitungan menit.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="contact-wrap">
+        <!-- INFO KONTAK -->
+        <div class="contact-info reveal">
+          <h3>Kontak Langsung</h3>
+          <p>Pilih cara paling nyaman buat kamu. Admin online 24 jam setiap hari.</p>
+
+          <div class="c-item">
+            <div class="c-ico">📧</div>
+            <div>
+              <b>Email</b>
+              <a href="mailto:EMAIL_ANDA@gmail.com">nopzzzpalll@gmail.com</a>
+              <button class="copy-btn" data-copy="EMAIL_ANDA@gmail.com">Copy</button>
+            </div>
+          </div>
+
+          <div class="c-item">
+            <div class="c-ico">📱</div>
+            <div>
+              <b>WhatsApp / No. HP</b>
+              <a href="https://wa.me/6281234567890" target="_blank" rel="noopener">+62 818-0434-9328</a>
+              <button class="copy-btn" data-copy="6281234567890">Copy</button>
+            </div>
+          </div>
+
+          <div class="c-item">
+            <div class="c-ico">📸</div>
+            <div>
+              <b>Instagram / DM</b>
+              <a href="https://instagram.com/USERNAME_IG" target="_blank" rel="noopener">@USERNAME_IG</a>
+            </div>
+          </div>
+
+          <div class="c-item">
+            <div class="c-ico">🕐</div>
+            <div>
+              <b>Jam Operasional</b>
+              <span>Setiap Hari — 08.00 s/d 24.00 WIB</span>
+            </div>
+          </div>
+
+          <div class="c-item">
+            <div class="c-ico">📍</div>
+            <div>
+              <b>Lokasi</b>
+              <span>Klaten, Jawa Tengah, Indonesia (Online Service)</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- FORM ORDER -->
+        <form id="orderForm" class="reveal" novalidate>
+          <h3>Form Pemesanan</h3>
+          <p>Semua kolom bertanda * wajib diisi.</p>
+
+          <div class="row-2">
+            <div class="field">
+              <label for="nama">Nama Lengkap *</label>
+              <input type="text" id="nama" name="nama" placeholder="Nama kamu" required />
+            </div>
+            <div class="field">
+              <label for="hp">No. HP / WhatsApp *</label>
+              <input type="tel" id="hp" name="hp" placeholder="08xxxxxxxxxx" required />
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="email">Email *</label>
+            <input type="email" id="email" name="email" placeholder="emailkamu@example.com" required />
+          </div>
+
+          <div class="field">
+            <label for="paket">Pilih Paket *</label>
+            <select id="paket" name="paket" required>
+              <option value="">-- Pilih Paket Joki --</option>
+              <option>Paket Starter (Epic → Legend) - Rp 50.000</option>
+              <option>Paket Pro (Legend → Mythic) - Rp 150.000</option>
+              <option>Paket Sultan (Mythic → Mythical Glory) - Rp 350.000</option>
+              <option>Paket Winrate Boost (10 Match) - Rp 100.000</option>
+              <option>Jasa Mabar Bareng Pro Player - Rp 25.000/game</option>
+              <option>Paket Farm Emblem & BP (7 Hari) - Rp 75.000</option>
+              <option>Custom / Konsultasi Dulu</option>
+            </select>
+          </div>
+
+          <div class="row-2">
+            <div class="field">
+              <label for="rankAwal">Rank Saat Ini</label>
+              <input type="text" id="rankAwal" name="rankAwal" placeholder="Contoh: Epic III" />
+            </div>
+            <div class="field">
+              <label for="rankTarget">Rank Target</label>
+              <input type="text" id="rankTarget" name="rankTarget" placeholder="Contoh: Mythic V" />
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="catatan">Catatan Tambahan</label>
+            <textarea id="catatan" name="catatan" placeholder="Contoh: request hero Fanny, jangan main malam hari, dll."></textarea>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" class="btn btn-gold">📧 Kirim ke Email</button>
+            <button type="button" class="btn btn-wa" id="waBtn">💬 Kirim ke WhatsApp</button>
+          </div>
+
+          <p class="form-hint">
+            Dengan mengirim form ini, kamu akan diarahkan ke aplikasi Email / WhatsApp untuk mengirim pesan.
+          </p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top:20px">
+    <div class="container">
+      <div class="cta-banner reveal">
+        <h2>Butuh Bantuan Cepat?</h2>
+        <p>Chat langsung admin kami via WhatsApp — dibalas dalam hitungan menit.</p>
+        <div class="hero-actions">
+          <a href="https://wa.me/6281234567890" target="_blank" class="btn btn-wa">💬 Chat WhatsApp</a>
+          <a href="mailto:EMAIL_ANDA@gmail.com" class="btn btn-ghost">📧 Kirim Email</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div class="foot-grid">
+        <div>
+          <a href="index.html" class="logo" style="margin-bottom:16px"><div class="logo-mark">ML</div><span>MLBB JOKI<small>PRO SERVICE</small></span></a>
+          <p>Jasa joki Mobile Legends terpercaya sejak 2020.</p>
+          <div class="socials">
+            <a href="https://wa.me/6281234567890" target="_blank" title="WhatsApp">💬</a>
+            <a href="https://instagram.com/USERNAME_IG" target="_blank" title="Instagram">📸</a>
+            <a href="mailto:EMAIL_ANDA@gmail.com" title="Email">📧</a>
+          </div>
+        </div>
+        <div><h4>Menu</h4><ul>
+          <li><a href="index.html">Home</a></li><li><a href="paket.html">Paket</a></li>
+          <li><a href="benefit.html">Benefit</a></li><li><a href="testimoni.html">Testimoni</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+        </ul></div>
+        <div><h4>Layanan</h4><ul>
+          <li><a href="paket.html">Joki Rank</a></li><li><a href="paket.html">Winrate Boost</a></li>
+          <li><a href="paket.html">Jasa Mabar</a></li><li><a href="paket.html">Farm Emblem</a></li>
+          <li><a href="kontak.html">Konsultasi</a></li>
+        </ul></div>
+      </div>
+      <div class="copy"><span>© <span id="year"></span> MLBB Joki Pro. All rights reserved.</span><span>Dibuat dengan ❤️ untuk gamers Indonesia</span></div>
+      <p class="disclaimer">Disclaimer: MLBB Joki Pro bukan afiliasi resmi Moonton / Mobile Legends: Bang Bang.</p>
+    </div>
+  </footer>
+
+  <button id="toTop" aria-label="Ke atas">↑</button>
+  <script src="script.js"></script>
+</body>
+</html>
